@@ -50,4 +50,5 @@ Output -> Organized by stores
 ```
 
 ## 其他相同概念的 Repository
+* [alssndro/uniqlo-stock-checker](https://github.com/alssndro/uniqlo-stock-checker): 直接把庫存寫成可以打的 API
 * [nake12/uniqlostockchecker](https://github.com/nake12/uniqlostockchecker): 定期刷新固定單品的庫存，一但有庫存就會寄信通知
