@@ -48,3 +48,6 @@ Output -> Organized by stores
   }
 ]
 ```
+
+## 其他相同概念的 Repository
+* [nake12/uniqlostockchecker](https://github.com/nake12/uniqlostockchecker): 定期刷新固定單品的庫存，一但有庫存就會寄信通知
